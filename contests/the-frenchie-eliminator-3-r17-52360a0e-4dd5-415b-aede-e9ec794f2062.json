@@ -1,0 +1,322 @@
+{
+  "tournament_id": "dfd03c6a-c1c2-432e-962d-45d63e50ccc0",
+  "tournament_title": "The Frenchie Eliminator 3",
+  "tournament_round_id": "52360a0e-4dd5-415b-aede-e9ec794f2062",
+  "round_number": 17,
+  "round_title": "Championship",
+  "week_start": 17,
+  "week_end": 17,
+  "slate_id": "fcea1fa8-db76-4764-ac58-6a4e865c41c1",
+  "downloaded_at": "2026-12-30T16:16:50.026Z",
+  "entry_count": 2,
+  "unmapped_appearance_ids": [],
+  "season": 2026,
+  "contest_style_name": "NFL Best Ball",
+  "scoring_type_id": "ccf300b0-9197-5951-bd96-cba84ad71e86",
+  "entries": [
+    {
+      "username": "benrutan11",
+      "user_id": "9306c112-e48d-48b9-9db1-9686d6e0c723",
+      "tournament_round_entry_id": "c20bca61-defa-4215-a28c-29dc294cdaa5",
+      "draft_id": "e647c0ca-0594-412e-8a7a-8ae6d3881de2",
+      "roster": [
+        {
+          "player_name": "Ja'Marr Chase",
+          "position": "WR",
+          "team": "CIN",
+          "player_id": "19818cc6-e21b-4258-9315-93cb64fb92e7",
+          "appearance_id": "5c66e890-4f10-481c-88eb-912c550bf2ba",
+          "team_id": "ab235cf0-a041-5d36-8241-90a90f0dcb5e"
+        },
+        {
+          "player_name": "Nico Collins",
+          "position": "WR",
+          "team": "HOU",
+          "player_id": "4817d915-eef0-4ff3-8a53-3652bd6ea36a",
+          "appearance_id": "e2b0cd15-6908-4f32-97d6-4eaff176ceb3",
+          "team_id": "4ab08caa-b79d-598e-82ef-0906a60d2a89"
+        },
+        {
+          "player_name": "Kyren Williams",
+          "position": "RB",
+          "team": "LAR",
+          "player_id": "df0c7db6-0a74-4343-a31e-0b64e2d6b0ea",
+          "appearance_id": "1bc3826b-6430-4dda-aeef-3ba49dee7ead",
+          "team_id": "d150534e-6a05-587b-b9e3-50ef86602e20"
+        },
+        {
+          "player_name": "Bhayshul Tuten",
+          "position": "RB",
+          "team": "JAX",
+          "player_id": "dcd23250-bfbe-4f79-a5ce-d769546eb4df",
+          "appearance_id": "a8daeb2f-5bfb-4e08-8af2-4bcfb37cdda4",
+          "team_id": "b49b653c-dc7c-516e-b1c2-da1b30d1b1a6"
+        },
+        {
+          "player_name": "Bucky Irving",
+          "position": "RB",
+          "team": "TB",
+          "player_id": "8344283b-c062-4719-b8d9-ab751543e329",
+          "appearance_id": "a1d87ee9-636f-46c9-abf1-51d4d8d3d63e",
+          "team_id": "1a20f1da-c502-5224-9c4a-bc363174cd21"
+        },
+        {
+          "player_name": "DK Metcalf",
+          "position": "WR",
+          "team": "PIT",
+          "player_id": "9fce5a42-43cc-4cf2-8732-b37153519ea6",
+          "appearance_id": "dbfcd080-8794-4d34-a8ad-3a5a2036ff59",
+          "team_id": "ecc8eb1b-f714-57a6-bcf3-b183dd6c12a8"
+        },
+        {
+          "player_name": "Joe Burrow",
+          "position": "QB",
+          "team": "CIN",
+          "player_id": "a0fa2a74-640b-4cc1-a5d8-841ab9557fe0",
+          "appearance_id": "66918600-1abd-4d14-b0f4-a612249686bc",
+          "team_id": "ab235cf0-a041-5d36-8241-90a90f0dcb5e"
+        },
+        {
+          "player_name": "Chuba Hubbard",
+          "position": "RB",
+          "team": "CAR",
+          "player_id": "a98ff9f4-f919-47e4-9f24-40c36ca9d537",
+          "appearance_id": "a0e037ae-125d-430e-aac8-213f63750e0e",
+          "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f"
+        },
+        {
+          "player_name": "Harold Fannin",
+          "position": "TE",
+          "team": "CLE",
+          "player_id": "92fba03a-0598-40a5-90f3-533d03a7bc8e",
+          "appearance_id": "606b0e0f-4900-495a-9c35-9911887b1687",
+          "team_id": "338ae7df-02ad-5a94-9767-60f511bd55e1"
+        },
+        {
+          "player_name": "Khalil Shakir",
+          "position": "WR",
+          "team": "BUF",
+          "player_id": "228a3bf6-f9f3-412c-afe0-5768c4d03c49",
+          "appearance_id": "6025c565-0709-4dc2-af45-8e563f9be70c",
+          "team_id": "0719b253-43db-532e-8b5c-6c12c6c3f951"
+        },
+        {
+          "player_name": "Tyler Shough",
+          "position": "QB",
+          "team": "NO",
+          "player_id": "1facaf38-e5d4-4318-b776-0eaf37e95321",
+          "appearance_id": "8910adf8-41d7-40ab-b6be-184b5270ef6f",
+          "team_id": "530518ed-91db-57c4-9077-27cc0dd9a293"
+        },
+        {
+          "player_name": "Daniel Jones",
+          "position": "QB",
+          "team": "ATL",
+          "player_id": "5f726fce-7288-44e9-b9a0-a2cc3a0ed882",
+          "appearance_id": "e77462f7-3bdc-4216-97a3-6adf76872f94",
+          "team_id": "8699a914-7d44-5a36-b7a6-2063d3ea761f"
+        },
+        {
+          "player_name": "Tre Tucker",
+          "position": "WR",
+          "team": "LV",
+          "player_id": "6d43b896-92a0-4ffd-8fe2-4a2ec2346e39",
+          "appearance_id": "b721979e-5d42-4a73-9701-ba7c8dba137d",
+          "team_id": "5ce78c37-b02c-52da-9e4f-fcd65b6ccb76"
+        },
+        {
+          "player_name": "Jaydon Blue",
+          "position": "RB",
+          "team": "NO",
+          "player_id": "4f83f1e4-dec6-4a48-8f7f-645cd3aead25",
+          "appearance_id": "1b00252a-83b8-46e6-95e6-a5467d498d35",
+          "team_id": "530518ed-91db-57c4-9077-27cc0dd9a293"
+        },
+        {
+          "player_name": "Dalton Schultz",
+          "position": "TE",
+          "team": "HOU",
+          "player_id": "e861f743-837a-47dd-a2a9-de23d4e7e363",
+          "appearance_id": "6124cbbe-6ab3-48b0-b3c0-9d9be4a79ff4",
+          "team_id": "4ab08caa-b79d-598e-82ef-0906a60d2a89"
+        },
+        {
+          "player_name": "Pat Bryant",
+          "position": "WR",
+          "team": "DEN",
+          "player_id": "98f32b6f-5f4a-45d6-bc4e-88b81edc0850",
+          "appearance_id": "066ecff3-a202-417b-8d19-4a4eb915db72",
+          "team_id": "7b3b21be-a209-5dee-a3f7-3fae61f52a1e"
+        },
+        {
+          "player_name": "Cyrus Allen",
+          "position": "WR",
+          "team": "KC",
+          "player_id": "61237872-a193-4bb5-971e-495b5cf7147d",
+          "appearance_id": "50dde8cf-8dc0-4a00-8822-5f3bfcf7555a",
+          "team_id": "a6f458f4-5078-56e4-a839-af96f1191314"
+        },
+        {
+          "player_name": "Mike Gesicki",
+          "position": "TE",
+          "team": "CIN",
+          "player_id": "da1f257c-ac6f-4146-988a-e0d417ac1cda",
+          "appearance_id": "9cf2579e-3ac6-4ce9-9ad2-4ce2729baea4",
+          "team_id": "ab235cf0-a041-5d36-8241-90a90f0dcb5e"
+        }
+      ]
+    },
+    {
+      "username": "duke947",
+      "user_id": "43d68d91-616d-4028-ae9f-b6436fe86476",
+      "tournament_round_entry_id": "39f7a9f2-03eb-4b28-a063-c7016c779136",
+      "draft_id": "e647c0ca-0594-412e-8a7a-8ae6d3881de2",
+      "roster": [
+        {
+          "player_name": "CeeDee Lamb",
+          "position": "WR",
+          "team": "DAL",
+          "player_id": "4de8084d-aa1a-43c7-9676-0def5b39e980",
+          "appearance_id": "ac445441-e108-44b8-a4d6-2ff1e9799551",
+          "team_id": "26e67e06-664e-50a6-ad7b-c102705fde8b"
+        },
+        {
+          "player_name": "Kenneth Walker III",
+          "position": "RB",
+          "team": "KC",
+          "player_id": "4ccbad89-b2df-4502-9944-eedc4ec9060a",
+          "appearance_id": "58ada21e-d944-4319-97fc-a42d39b613da",
+          "team_id": "a6f458f4-5078-56e4-a839-af96f1191314"
+        },
+        {
+          "player_name": "Josh Allen",
+          "position": "QB",
+          "team": "BUF",
+          "player_id": "99398db6-2ffb-42e9-bdb0-4312a399ab08",
+          "appearance_id": "b597d7d1-1b74-4834-b176-0d6968739662",
+          "team_id": "0719b253-43db-532e-8b5c-6c12c6c3f951"
+        },
+        {
+          "player_name": "Tetairoa McMillan",
+          "position": "WR",
+          "team": "CAR",
+          "player_id": "d4af82a6-7aea-4dd8-8d40-912051b1d2b8",
+          "appearance_id": "3130bf9a-5416-40e0-a47a-473b07a4bd85",
+          "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f"
+        },
+        {
+          "player_name": "D.J. Moore",
+          "position": "WR",
+          "team": "BUF",
+          "player_id": "6d1e2e6b-00ea-4889-9db1-f6ff25eeb3f1",
+          "appearance_id": "6adbd929-e93a-4a39-b789-c36c9cae3023",
+          "team_id": "0719b253-43db-532e-8b5c-6c12c6c3f951"
+        },
+        {
+          "player_name": "Jaylen Warren",
+          "position": "RB",
+          "team": "PIT",
+          "player_id": "290ec831-46e1-4b99-815e-e40a35db0e5a",
+          "appearance_id": "0097a0ea-4c08-4000-a860-74d74eb2f44a",
+          "team_id": "ecc8eb1b-f714-57a6-bcf3-b183dd6c12a8"
+        },
+        {
+          "player_name": "J.K. Dobbins",
+          "position": "RB",
+          "team": "JAX",
+          "player_id": "5c1011d7-af2e-452b-9a72-693329dbcc24",
+          "appearance_id": "ccc0a40e-1794-4e8a-9414-60c8fecffe43",
+          "team_id": "b49b653c-dc7c-516e-b1c2-da1b30d1b1a6"
+        },
+        {
+          "player_name": "Jordan Mason",
+          "position": "RB",
+          "team": "MIN",
+          "player_id": "54fa09dc-30db-4625-9a36-95f59589e4a9",
+          "appearance_id": "9658836a-9eba-49d9-9b64-017e5a2ee61e",
+          "team_id": "5af1e185-627e-5345-851d-3c65c5b66614"
+        },
+        {
+          "player_name": "Jakobi Meyers",
+          "position": "WR",
+          "team": "JAX",
+          "player_id": "d69c19b0-4c6f-448a-9690-27f4a4ed54f9",
+          "appearance_id": "b3294407-f8bc-4e36-9eb0-d02f803daa81",
+          "team_id": "b49b653c-dc7c-516e-b1c2-da1b30d1b1a6"
+        },
+        {
+          "player_name": "George Kittle",
+          "position": "TE",
+          "team": "SF",
+          "player_id": "8827456d-da1d-4708-92c9-135d3d426795",
+          "appearance_id": "037a5bb2-009e-45c3-95ac-93efba7aee34",
+          "team_id": "7161e62b-de20-56e2-a300-0dc23637faaa"
+        },
+        {
+          "player_name": "Isaiah Likely",
+          "position": "TE",
+          "team": "NYG",
+          "player_id": "59c11870-cdb6-4c4f-be1b-92d2fcb98c32",
+          "appearance_id": "aab0d494-323c-4ae1-9d7b-e45f8249fb64",
+          "team_id": "d40a4380-49a6-5b5f-ab7d-f5393787ed12"
+        },
+        {
+          "player_name": "Tyler Allgeier",
+          "position": "RB",
+          "team": "ARI",
+          "player_id": "c45eb3b7-6eee-4d80-82d6-4aaec07940fc",
+          "appearance_id": "aef8f278-0b49-4ef4-9e7d-996b4b946ff6",
+          "team_id": "8459772c-695a-5890-afa1-7ec38da17201"
+        },
+        {
+          "player_name": "Jalen McMillan",
+          "position": "WR",
+          "team": "TB",
+          "player_id": "5b2de9a5-923a-4dc8-9685-024e784b7856",
+          "appearance_id": "3143948c-3662-4caa-87d9-e184ad45ad2e",
+          "team_id": "1a20f1da-c502-5224-9c4a-bc363174cd21"
+        },
+        {
+          "player_name": "Geno Smith",
+          "position": "QB",
+          "team": "NYJ",
+          "player_id": "0c2fb25a-641d-4a25-ab43-3d440da57be3",
+          "appearance_id": "ede869a6-51e5-4567-a5ba-f9aa0711f70e",
+          "team_id": "516ded41-e882-5175-9a00-d0b4c028eb74"
+        },
+        {
+          "player_name": "Cyrus Allen",
+          "position": "WR",
+          "team": "KC",
+          "player_id": "61237872-a193-4bb5-971e-495b5cf7147d",
+          "appearance_id": "50dde8cf-8dc0-4a00-8822-5f3bfcf7555a",
+          "team_id": "a6f458f4-5078-56e4-a839-af96f1191314"
+        },
+        {
+          "player_name": "Kenyon Sadiq",
+          "position": "TE",
+          "team": "NYJ",
+          "player_id": "03826128-13cd-4ea6-8b5f-911aa427db82",
+          "appearance_id": "84af2515-b675-4b11-8fc5-9e73f9b83dc9",
+          "team_id": "516ded41-e882-5175-9a00-d0b4c028eb74"
+        },
+        {
+          "player_name": "Emmett Johnson",
+          "position": "RB",
+          "team": "KC",
+          "player_id": "ed20073d-5c60-415b-92b7-e50da2942e8e",
+          "appearance_id": "9e991fa5-11cf-4b5d-9c37-6275b73ea814",
+          "team_id": "a6f458f4-5078-56e4-a839-af96f1191314"
+        },
+        {
+          "player_name": "Jacoby Brissett",
+          "position": "QB",
+          "team": "BAL",
+          "player_id": "505405b8-19e0-4e74-9c0a-c29e5c8ae1bb",
+          "appearance_id": "8abad1a1-155e-4f7c-bf92-0ab3375089cf",
+          "team_id": "01bfe9d5-f671-57ed-aa60-249fcca9267c"
+        }
+      ]
+    }
+  ]
+}
