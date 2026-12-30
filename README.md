@@ -1,8 +1,7 @@
 # Underdog 2026 Week 17 finals
 
 **78 contests, 19,956 finalist rosters.** Player names, positions and NFL teams
-are included directly in each roster. No ID mapping files or API calls are
-needed to read the data.
+are included directly in each roster
 
 ```text
 README.md
@@ -11,12 +10,9 @@ contests/
 payouts.json
 ```
 
-All files are UTF-8 JSON, not JSON Lines. This is the **2026 NFL season**;
-Week 17 games take place in January 2027.
+All files are UTF-8 JSON
 
 ## Contest JSON schema
-
-The following is an illustrative record, not an actual finalist entry.
 
 ```json
 {
@@ -86,7 +82,7 @@ The following is an illustrative record, not an actual finalist entry.
 | `roster[].player_name` | Player's full name from the public Underdog player snapshot. |
 | `roster[].position` | Reference position abbreviation such as QB, RB, WR or TE. |
 | `roster[].team` | NFL team abbreviation, or `null` when unassigned/unknown. |
-| `roster[].player_id` | Native Underdog player UUID; not a Sleeper/DraftKings ID. |
+| `roster[].player_id` | Native Underdog player UUID |
 | `roster[].appearance_id` | Native appearance UUID in this contest's slate. |
 | `roster[].team_id` | Native NFL team UUID, or `null`; **not a fantasy roster ID**. |
 
