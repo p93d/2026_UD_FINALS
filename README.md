@@ -8,6 +8,10 @@ README.md
 contests/
   <contest-name>-r<round>-<round-id>.json
 payouts.json
+dk/
+  contests/
+    <contest-name>-r<round>-<round-id>.json
+  payouts.json
 ```
 
 All files are UTF-8 JSON
@@ -161,6 +165,16 @@ This is a finalist-only dataset, not original tournament fields or earlier-round
 rosters. It cannot establish advancement rates. The 78 downloaded contests are
 not a claim to cover every Underdog contest. "Finals" describes the stage, not
 finalized scores. Contest styles do not supply a complete scoring/lineup rulebook.
+
+## DraftKings finals (`dk/`)
+
+**43 contests, 3,562 finalist rosters** (Full PPR), formatted to match the same contest and payout JSON schemas as `contests/` and `payouts.json`:
+
+- `dk/contests/<contest-name>-r4-<round-id>.json` — same contest schema. `player_id` and `team_id` use the same Underdog player/team UUIDs as `contests/` so cross-site player comparisons work directly on `player_id`.
+- `dk/payouts.json` — same expanded single-array payout schema. For qualifier finals awarding tickets to top places, `prize` reflects the ticket's face-value equivalent (`20000.00` for `$3M King of the Desert` tickets, `1000.00` for `$500K Pocket Cup` tickets).
+- `contest_style_name` is `"DraftKings NFL Best Ball (Full PPR)"` and `scoring_type_id` is `"dk-full-ppr"`.
+- `user_id`, `draft_id`, `entry_style_id`, and `entry_fee` are `null` (not included in DraftKings CSV exports).
+- Unofficial community-uploaded DraftKings Week 17 finals dataset; not endorsed by DraftKings and not a claim to cover every DraftKings contest.
 
 ## Sources
 
