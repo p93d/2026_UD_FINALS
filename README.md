@@ -1,6 +1,6 @@
 # Underdog 2026 Week 17 finals
 
-**78 Underdog contests, 19,956 finalist rosters** (+ **43 DraftKings contests, 3,562 finalist rosters** in [`dk/`](#draftkings-finals-dk)). Player names, positions and NFL teams
+**78 Underdog contests, 19,956 finalist rosters** (+ **49 DraftKings contests, 3,696 finalist rosters** in [`dk/`](#draftkings-finals-dk)). Player names, positions and NFL teams
 are included directly in each roster
 
 ```text
@@ -168,7 +168,7 @@ finalized scores. Contest styles do not supply a complete scoring/lineup ruleboo
 
 ## DraftKings finals (`dk/`)
 
-**43 contests, 3,562 finalist rosters** (Full PPR), formatted to match the same contest and payout JSON schemas as `contests/` and `payouts.json`:
+**49 contests, 3,696 finalist rosters** (Full PPR), formatted to match the same contest and payout JSON schemas as `contests/` and `payouts.json`:
 
 - `dk/contests/<contest-name>-r4-<round-id>.json` — same contest schema. `player_id` and `team_id` use the same Underdog player/team UUIDs as `contests/` so cross-site player comparisons work directly on `player_id`.
 - `dk/payouts.json` — same expanded single-array payout schema. For qualifier finals awarding tickets to top places, `prize` reflects the ticket's face-value equivalent (`20000.00` for `$3M King of the Desert` tickets, `1000.00` for `$500K Pocket Cup` tickets).

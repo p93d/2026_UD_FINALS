@@ -8,7 +8,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -4378,7 +4378,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -4464,7 +4464,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -4658,7 +4658,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -4888,7 +4888,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -5058,7 +5058,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -5128,6 +5128,186 @@
     ]
   },
   {
+    "tournament_id": "dkf-3363d7ccc11272df",
+    "tournament_title": "DK Chain-Mover II",
+    "tournament_round_id": "dkfr-3363d7ccc11272df",
+    "round_number": 4,
+    "entry_count": 34,
+    "entry_style_id": null,
+    "currency": "USD",
+    "source_url": "https://udtracker.app/best-ball/dk-finals",
+    "fetched_at": "2026-12-31T00:10:20Z",
+    "entry_fee": null,
+    "payouts": [
+      {
+        "position": 1,
+        "prize": "50000.00"
+      },
+      {
+        "position": 2,
+        "prize": "30000.00"
+      },
+      {
+        "position": 3,
+        "prize": "20000.00"
+      },
+      {
+        "position": 4,
+        "prize": "10480.00"
+      },
+      {
+        "position": 5,
+        "prize": "7500.00"
+      },
+      {
+        "position": 6,
+        "prize": "5000.00"
+      },
+      {
+        "position": 7,
+        "prize": "4000.00"
+      },
+      {
+        "position": 8,
+        "prize": "4000.00"
+      },
+      {
+        "position": 9,
+        "prize": "3000.00"
+      },
+      {
+        "position": 10,
+        "prize": "3000.00"
+      },
+      {
+        "position": 11,
+        "prize": "2000.00"
+      },
+      {
+        "position": 12,
+        "prize": "2000.00"
+      },
+      {
+        "position": 13,
+        "prize": "2000.00"
+      },
+      {
+        "position": 14,
+        "prize": "2000.00"
+      },
+      {
+        "position": 15,
+        "prize": "2000.00"
+      },
+      {
+        "position": 16,
+        "prize": "1500.00"
+      },
+      {
+        "position": 17,
+        "prize": "1500.00"
+      },
+      {
+        "position": 18,
+        "prize": "1500.00"
+      },
+      {
+        "position": 19,
+        "prize": "1500.00"
+      },
+      {
+        "position": 20,
+        "prize": "1500.00"
+      },
+      {
+        "position": 21,
+        "prize": "1000.00"
+      },
+      {
+        "position": 22,
+        "prize": "1000.00"
+      },
+      {
+        "position": 23,
+        "prize": "1000.00"
+      },
+      {
+        "position": 24,
+        "prize": "1000.00"
+      },
+      {
+        "position": 25,
+        "prize": "1000.00"
+      },
+      {
+        "position": 26,
+        "prize": "500.00"
+      },
+      {
+        "position": 27,
+        "prize": "500.00"
+      },
+      {
+        "position": 28,
+        "prize": "500.00"
+      },
+      {
+        "position": 29,
+        "prize": "500.00"
+      },
+      {
+        "position": 30,
+        "prize": "500.00"
+      },
+      {
+        "position": 31,
+        "prize": "500.00"
+      },
+      {
+        "position": 32,
+        "prize": "500.00"
+      },
+      {
+        "position": 33,
+        "prize": "500.00"
+      },
+      {
+        "position": 34,
+        "prize": "500.00"
+      }
+    ]
+  },
+  {
+    "tournament_id": "dkf-b0736039c48c024e",
+    "tournament_title": "DK Combine",
+    "tournament_round_id": "dkfr-b0736039c48c024e",
+    "round_number": 4,
+    "entry_count": 4,
+    "entry_style_id": null,
+    "currency": "USD",
+    "source_url": "https://udtracker.app/best-ball/dk-finals",
+    "fetched_at": "2026-12-31T00:10:20Z",
+    "entry_fee": null,
+    "payouts": [
+      {
+        "position": 1,
+        "prize": "20000.00"
+      },
+      {
+        "position": 2,
+        "prize": "15000.00"
+      },
+      {
+        "position": 3,
+        "prize": "10925.00"
+      },
+      {
+        "position": 4,
+        "prize": "10925.00"
+      }
+    ]
+  },
+  {
     "tournament_id": "dkf-bfd44c8790a804e0",
     "tournament_title": "DK Draft Day II",
     "tournament_round_id": "dkfr-bfd44c8790a804e0",
@@ -5136,7 +5316,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -5174,7 +5354,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -5324,7 +5504,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -5422,6 +5602,48 @@
     ]
   },
   {
+    "tournament_id": "dkf-ec224a7c38ad858a",
+    "tournament_title": "DK Hot Route 2",
+    "tournament_round_id": "dkfr-ec224a7c38ad858a",
+    "round_number": 4,
+    "entry_count": 7,
+    "entry_style_id": null,
+    "currency": "USD",
+    "source_url": "https://udtracker.app/best-ball/dk-finals",
+    "fetched_at": "2026-12-31T00:10:20Z",
+    "entry_fee": null,
+    "payouts": [
+      {
+        "position": 1,
+        "prize": "15000.00"
+      },
+      {
+        "position": 2,
+        "prize": "9400.00"
+      },
+      {
+        "position": 3,
+        "prize": "5000.00"
+      },
+      {
+        "position": 4,
+        "prize": "4000.00"
+      },
+      {
+        "position": 5,
+        "prize": "3000.00"
+      },
+      {
+        "position": 6,
+        "prize": "2000.00"
+      },
+      {
+        "position": 7,
+        "prize": "1500.00"
+      }
+    ]
+  },
+  {
     "tournament_id": "dkf-4f80563cc442ccdc",
     "tournament_title": "DK Hyperspeed Tuddy",
     "tournament_round_id": "dkfr-4f80563cc442ccdc",
@@ -5430,7 +5652,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -5556,7 +5778,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -5682,7 +5904,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -5800,6 +6022,236 @@
     ]
   },
   {
+    "tournament_id": "dkf-70ed01665481cc1a",
+    "tournament_title": "DK King of the Desert Qual #1",
+    "tournament_round_id": "dkfr-70ed01665481cc1a",
+    "round_number": 4,
+    "entry_count": 54,
+    "entry_style_id": null,
+    "currency": "USD",
+    "source_url": "https://udtracker.app/best-ball/dk-finals",
+    "fetched_at": "2026-12-31T00:10:20Z",
+    "entry_fee": null,
+    "payouts": [
+      {
+        "position": 1,
+        "prize": "20000.00"
+      },
+      {
+        "position": 2,
+        "prize": "1000.00"
+      },
+      {
+        "position": 3,
+        "prize": "738.00"
+      },
+      {
+        "position": 4,
+        "prize": "500.00"
+      },
+      {
+        "position": 5,
+        "prize": "400.00"
+      },
+      {
+        "position": 6,
+        "prize": "300.00"
+      },
+      {
+        "position": 7,
+        "prize": "200.00"
+      },
+      {
+        "position": 8,
+        "prize": "200.00"
+      },
+      {
+        "position": 9,
+        "prize": "150.00"
+      },
+      {
+        "position": 10,
+        "prize": "150.00"
+      },
+      {
+        "position": 11,
+        "prize": "100.00"
+      },
+      {
+        "position": 12,
+        "prize": "100.00"
+      },
+      {
+        "position": 13,
+        "prize": "100.00"
+      },
+      {
+        "position": 14,
+        "prize": "100.00"
+      },
+      {
+        "position": 15,
+        "prize": "100.00"
+      },
+      {
+        "position": 16,
+        "prize": "75.00"
+      },
+      {
+        "position": 17,
+        "prize": "75.00"
+      },
+      {
+        "position": 18,
+        "prize": "75.00"
+      },
+      {
+        "position": 19,
+        "prize": "75.00"
+      },
+      {
+        "position": 20,
+        "prize": "75.00"
+      },
+      {
+        "position": 21,
+        "prize": "75.00"
+      },
+      {
+        "position": 22,
+        "prize": "75.00"
+      },
+      {
+        "position": 23,
+        "prize": "75.00"
+      },
+      {
+        "position": 24,
+        "prize": "75.00"
+      },
+      {
+        "position": 25,
+        "prize": "75.00"
+      },
+      {
+        "position": 26,
+        "prize": "50.00"
+      },
+      {
+        "position": 27,
+        "prize": "50.00"
+      },
+      {
+        "position": 28,
+        "prize": "50.00"
+      },
+      {
+        "position": 29,
+        "prize": "50.00"
+      },
+      {
+        "position": 30,
+        "prize": "50.00"
+      },
+      {
+        "position": 31,
+        "prize": "50.00"
+      },
+      {
+        "position": 32,
+        "prize": "50.00"
+      },
+      {
+        "position": 33,
+        "prize": "50.00"
+      },
+      {
+        "position": 34,
+        "prize": "50.00"
+      },
+      {
+        "position": 35,
+        "prize": "50.00"
+      },
+      {
+        "position": 36,
+        "prize": "50.00"
+      },
+      {
+        "position": 37,
+        "prize": "50.00"
+      },
+      {
+        "position": 38,
+        "prize": "50.00"
+      },
+      {
+        "position": 39,
+        "prize": "50.00"
+      },
+      {
+        "position": 40,
+        "prize": "50.00"
+      },
+      {
+        "position": 41,
+        "prize": "50.00"
+      },
+      {
+        "position": 42,
+        "prize": "50.00"
+      },
+      {
+        "position": 43,
+        "prize": "50.00"
+      },
+      {
+        "position": 44,
+        "prize": "50.00"
+      },
+      {
+        "position": 45,
+        "prize": "50.00"
+      },
+      {
+        "position": 46,
+        "prize": "50.00"
+      },
+      {
+        "position": 47,
+        "prize": "50.00"
+      },
+      {
+        "position": 48,
+        "prize": "50.00"
+      },
+      {
+        "position": 49,
+        "prize": "50.00"
+      },
+      {
+        "position": 50,
+        "prize": "50.00"
+      },
+      {
+        "position": 51,
+        "prize": "50.00"
+      },
+      {
+        "position": 52,
+        "prize": "50.00"
+      },
+      {
+        "position": 53,
+        "prize": "50.00"
+      },
+      {
+        "position": 54,
+        "prize": "50.00"
+      }
+    ]
+  },
+  {
     "tournament_id": "dkf-174f361f2d62a442",
     "tournament_title": "DK King of the Desert Qual #10",
     "tournament_round_id": "dkfr-174f361f2d62a442",
@@ -5808,7 +6260,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -6094,7 +6546,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -6196,7 +6648,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -6298,7 +6750,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -6388,7 +6840,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -6482,15 +6934,57 @@
     ]
   },
   {
-    "tournament_id": "dkf-e8cf06326cb2f709",
+    "tournament_id": "dkf-bb505f6e4309d18e",
     "tournament_title": "DK Linebacker",
+    "tournament_round_id": "dkfr-bb505f6e4309d18e",
+    "round_number": 4,
+    "entry_count": 7,
+    "entry_style_id": null,
+    "currency": "USD",
+    "source_url": "https://udtracker.app/best-ball/dk-finals",
+    "fetched_at": "2026-12-31T00:10:20Z",
+    "entry_fee": null,
+    "payouts": [
+      {
+        "position": 1,
+        "prize": "20000.00"
+      },
+      {
+        "position": 2,
+        "prize": "11800.00"
+      },
+      {
+        "position": 3,
+        "prize": "7500.00"
+      },
+      {
+        "position": 4,
+        "prize": "6000.00"
+      },
+      {
+        "position": 5,
+        "prize": "5000.00"
+      },
+      {
+        "position": 6,
+        "prize": "4000.00"
+      },
+      {
+        "position": 7,
+        "prize": "3000.00"
+      }
+    ]
+  },
+  {
+    "tournament_id": "dkf-e8cf06326cb2f709",
+    "tournament_title": "DK Linebacker 2",
     "tournament_round_id": "dkfr-e8cf06326cb2f709",
     "round_number": 4,
     "entry_count": 5,
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -6524,7 +7018,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -6550,7 +7044,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -7112,7 +7606,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -7334,7 +7828,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -9180,7 +9674,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -10110,7 +10604,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -10856,7 +11350,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -11970,7 +12464,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -12164,7 +12658,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -12542,7 +13036,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -12776,7 +13270,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -12814,7 +13308,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -12992,7 +13486,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -13170,7 +13664,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -13348,7 +13842,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -13466,7 +13960,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -13644,7 +14138,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -13746,7 +14240,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -13824,7 +14318,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -14374,15 +14868,141 @@
     ]
   },
   {
-    "tournament_id": "dkf-10e59adcd3d8dcc2",
+    "tournament_id": "dkf-0e08030046c46b4a",
     "tournament_title": "DK Tuddy",
+    "tournament_round_id": "dkfr-0e08030046c46b4a",
+    "round_number": 4,
+    "entry_count": 28,
+    "entry_style_id": null,
+    "currency": "USD",
+    "source_url": "https://udtracker.app/best-ball/dk-finals",
+    "fetched_at": "2026-12-31T00:10:20Z",
+    "entry_fee": null,
+    "payouts": [
+      {
+        "position": 1,
+        "prize": "5000.00"
+      },
+      {
+        "position": 2,
+        "prize": "4000.00"
+      },
+      {
+        "position": 3,
+        "prize": "3000.00"
+      },
+      {
+        "position": 4,
+        "prize": "2000.00"
+      },
+      {
+        "position": 5,
+        "prize": "1500.00"
+      },
+      {
+        "position": 6,
+        "prize": "1010.00"
+      },
+      {
+        "position": 7,
+        "prize": "1010.00"
+      },
+      {
+        "position": 8,
+        "prize": "800.00"
+      },
+      {
+        "position": 9,
+        "prize": "800.00"
+      },
+      {
+        "position": 10,
+        "prize": "800.00"
+      },
+      {
+        "position": 11,
+        "prize": "600.00"
+      },
+      {
+        "position": 12,
+        "prize": "600.00"
+      },
+      {
+        "position": 13,
+        "prize": "600.00"
+      },
+      {
+        "position": 14,
+        "prize": "600.00"
+      },
+      {
+        "position": 15,
+        "prize": "600.00"
+      },
+      {
+        "position": 16,
+        "prize": "500.00"
+      },
+      {
+        "position": 17,
+        "prize": "500.00"
+      },
+      {
+        "position": 18,
+        "prize": "500.00"
+      },
+      {
+        "position": 19,
+        "prize": "500.00"
+      },
+      {
+        "position": 20,
+        "prize": "500.00"
+      },
+      {
+        "position": 21,
+        "prize": "500.00"
+      },
+      {
+        "position": 22,
+        "prize": "500.00"
+      },
+      {
+        "position": 23,
+        "prize": "500.00"
+      },
+      {
+        "position": 24,
+        "prize": "500.00"
+      },
+      {
+        "position": 25,
+        "prize": "500.00"
+      },
+      {
+        "position": 26,
+        "prize": "500.00"
+      },
+      {
+        "position": 27,
+        "prize": "500.00"
+      },
+      {
+        "position": 28,
+        "prize": "500.00"
+      }
+    ]
+  },
+  {
+    "tournament_id": "dkf-10e59adcd3d8dcc2",
+    "tournament_title": "DK Tuddy 2",
     "tournament_round_id": "dkfr-10e59adcd3d8dcc2",
     "round_number": 4,
     "entry_count": 14,
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -14452,7 +15072,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -14522,7 +15142,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -14648,7 +15268,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -14718,7 +15338,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
@@ -14788,7 +15408,7 @@
     "entry_style_id": null,
     "currency": "USD",
     "source_url": "https://udtracker.app/best-ball/dk-finals",
-    "fetched_at": "2026-12-30T19:04:42Z",
+    "fetched_at": "2026-12-31T00:10:20Z",
     "entry_fee": null,
     "payouts": [
       {
